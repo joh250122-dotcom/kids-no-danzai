@@ -1,0 +1,15 @@
+# 阻止蛋仔派对 - 2026版
+# 更新日期: 2026-03-15
+||eggyparty.com^
+||ep.163.com^
+||party.163.com^
+||epnos.netease.com^
+||d.eggyparty.com^
+||c.eggyparty.com^
+||res.eggyparty.com^
+||update.eggyparty.com^
+||log.eggyparty.com^
+||sdk.eggyparty.com^
+||api.eggyparty.com^
+||cdn.eggyparty.com^
+# 可继续补充你测试发现的其他域名
